@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Vajra Cool | Green Car Coolant | Uday Enterprises</title>
+  <meta
+    name="description"
+    content="Vajra Cool Green Car Coolant by Uday Enterprises. Engine cooling, anti-rust protection and reliable temperature control for automotive applications."
+  />
+  <meta name="theme-color" content="#050706" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- FontAwesome CDN -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            coolant: "#7CFF00",
+            coolantDark: "#3D8F00",
+            carbon: "#050706",
+            steel: "#111513",
+            graphite: "#191E1B"
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            display: ["Rajdhani", "sans-serif"]
+          },
+          boxShadow: {
+            neon: "0 0 30px rgba(124,255,0,0.20)",
+            neonStrong: "0 0 45px rgba(124,255,0,0.35)"
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #050706;
+      color: #f3f5f3;
+      font-family: "Inter", sans-serif;
+      overflow-x: hidden;
+    }
+
+    .display-font {
+      font-family: "Rajdhani", sans-serif;
+    }
+
+    .neon-text {
+      color: #7cff00;
+      text-shadow: 0 0 20px rgba(124, 255, 0, 0.35);
+    }
+
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(124, 255, 0, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(124, 255, 0, 0.035) 1px, transparent 1px);
+      background-size: 50px 50px;
+    }
+
+    .hero-glow {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: rgba(124, 255, 0, 0.08);
+      border-radius: 50%;
+      filter: blur(100px);
+      pointer-events: none;
+    }
+
+    .glass {
+      background: rgba(17, 21, 19, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(124, 255, 0, 0.10);
+    }
+
+    .card-hover {
+      transition: transform 0.35s ease, border-color 0.35s ease,
+        box-shadow 0.35s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-8px);
+      border-color: rgba(124, 255, 0, 0.45);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35),
+        0 0 30px rgba(124, 255, 0, 0.08);
+    }
+
+    .product-bottle {
+      position: relative;
+      width: 235px;
+      height: 390px;
+      margin: auto;
+      border-radius: 28px 28px 40px 40px;
+      background:
+        linear-gradient(
+          100deg,
+          rgba(255, 255, 255, 0.08),
+          transparent 20%,
+          rgba(255, 255, 255, 0.025) 55%,
+          transparent 80%
+        ),
+        linear-gradient(90deg, #101512, #1c241f 48%, #0b0e0c);
+      border: 2px solid rgba(255, 255, 255, 0.09);
+      box-shadow:
+        inset 15px 0 35px rgba(0, 0, 0, 0.45),
+        inset -10px 0 25px rgba(124, 255, 0, 0.035),
+        0 30px 80px rgba(0, 0, 0, 0.55),
+        0 0 60px rgba(124, 255, 0, 0.10);
+    }
+
+    .product-bottle::before {
+      content: "";
+      position: absolute;
+      top: -48px;
+      left: 72px;
+      width: 91px;
+      height: 58px;
+      border-radius: 9px 9px 5px 5px;
+      background:
+        repeating-linear-gradient(
+          90deg,
+          #0c100e 0px,
+          #0c100e 5px,
+          #252b27 6px,
+          #252b27 8px
+        );
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 -5px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .product-label {
+      position: absolute;
+      top: 115px;
+      left: 14px;
+      right: 14px;
+      height: 175px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #101510, #171e19);
+      border: 1px solid rgba(124, 255, 0, 0.42);
+      overflow: hidden;
+    }
+
+    .product-label::after {
+      content: "";
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      right: -90px;
+      top: -100px;
+      background: #7cff00;
+      opacity: 0.10;
+      border-radius: 50%;
+      filter: blur(15px);
+    }
+
+    .liquid-line {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: #7cff00;
+      box-shadow: 0 0 18px #7cff00;
+    }
+
+    .floating {
+      animation: floating 5s ease-in-out infinite;
+    }
+
+    @keyframes floating {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-13px);
+      }
+    }
+
+    .pulse-dot {
+      animation: pulseDot 2s infinite;
+    }
+
+    @keyframes pulseDot {
+      0% {
+        box-shadow: 0 0 0 0 rgba(124, 255, 0, 0.5);
+      }
+      70% {
+        box-shadow: 0 0 0 10px rgba(124, 255, 0, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(124, 255, 0, 0);
+      }
+    }
+
+    .section-line {
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(124, 255, 0, 0.45),
+        transparent
+      );
+    }
+
+    .input-field {
+      background: #0b0f0d;
+      border: 1px solid #29302c;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .input-field:focus {
+      outline: none;
+      border-color: #7cff00;
+      box-shadow: 0 0 0 3px rgba(124, 255, 0, 0.08);
+    }
+
+    .mobile-menu {
+      transition: max-height 0.3s ease, opacity 0.3s ease;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+    }
+
+    .mobile-menu.open {
+      max-height: 500px;
+      opacity: 1;
+    }
+
+    .scroll-indicator {
+      animation: scrollIndicator 1.8s ease-in-out infinite;
+    }
+
+    @keyframes scrollIndicator {
+      0%,
+      100% {
+        transform: translateY(0);
+        opacity: 0.5;
+      }
+      50% {
+        transform: translateY(7px);
+        opacity: 1;
+      }
+    }
+
+    ::selection {
+      background: #7cff00;
+      color: #050706;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #050706;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #293129;
+      border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #7cff00;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       NAVBAR
+  ========================== -->
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-[#050706]/85 backdrop-blur-xl">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="h-20 flex items-center justify-between">
+
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-xl bg-coolant/10 border border-coolant/30 flex items-center justify-center group-hover:bg-coolant/20 transition">
+            <i class="fa-solid fa-droplet text-coolant text-xl"></i>
+          </div>
+
+          <div>
+            <div class="display-font text-2xl font-bold tracking-wider leading-none">
+              VAJRA <span class="text-coolant">COOL</span>
+            </div>
+            <div class="text-[9px] tracking-[0.3em] text-gray-500 uppercase mt-1">
+              Automotive Coolant
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#home" class="text-sm text-gray-300 hover:text-coolant transition">Home</a>
+          <a href="#features" class="text-sm text-gray-300 hover:text-coolant transition">Benefits</a>
+          <a href="#about" class="text-sm text-gray-300 hover:text-coolant transition">About Us</a>
+          <a href="#contact" class="text-sm text-gray-300 hover:text-coolant transition">Contact</a>
+
+          <a
+            href="#contact"
+            class="ml-2 inline-flex items-center gap-2 rounded-lg bg-coolant px-5 py-3 text-sm font-bold text-black hover:bg-lime-300 transition shadow-neon"
+          >
+            <i class="fa-solid fa-truck-fast"></i>
+            Bulk Enquiry
+          </a>
+        </div>
+
+        <!-- Mobile Button -->
+        <button
+          id="menuButton"
+          class="md:hidden w-11 h-11 rounded-lg border border-white/10 text-gray-300 hover:text-coolant hover:border-coolant/40 transition"
+          aria-label="Open navigation menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <div id="mobileMenu" class="mobile-menu md:hidden">
+        <div class="py-4 border-t border-white/5 flex flex-col gap-1">
+          <a href="#home" class="mobile-link px-4 py-3 rounded-lg text-gray-300 hover:bg-white/5 hover:text-coolant">Home</a>
+          <a href="#features" class="mobile-link px-4 py-3 rounded-lg text-gray-300 hover:bg-white/5 hover:text-coolant">Benefits</a>
+          <a href="#about" class="mobile-link px-4 py-3 rounded-lg text-gray-300 hover:bg-white/5 hover:text-coolant">About Us</a>
+          <a href="#contact" class="mobile-link px-4 py-3 rounded-lg text-gray-300 hover:bg-white/5 hover:text-coolant">Contact</a>
+          <a href="#contact" class="mobile-link mt-2 px-4 py-3 rounded-lg bg-coolant text-black font-bold text-center">
+            Bulk Order Enquiry
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- =========================
+         HERO
+    ========================== -->
+    <section
+      id="home"
+      class="relative min-h-screen flex items-center pt-24 overflow-hidden grid-bg"
+    >
+      <div class="hero-glow -top-40 -right-40"></div>
+      <div class="hero-glow bottom-0 -left-60"></div>
+
+      <!-- Decorative Lines -->
+      <div class="absolute top-1/3 left-0 w-32 h-px bg-gradient-to-r from-coolant/40 to-transparent"></div>
+      <div class="absolute bottom-1/4 right-0 w-40 h-px bg-gradient-to-l from-coolant/30 to-transparent"></div>
+
+      <div class="max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-10 py-20">
+        <div class="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+
+          <!-- Hero Copy -->
+          <div class="relative z-10">
+
+            <div class="inline-flex items-center gap-3 rounded-full border border-coolant/20 bg-coolant/5 px-4 py-2 mb-7">
+              <span class="w-2 h-2 rounded-full bg-coolant pulse-dot"></span>
+              <span class="text-xs sm:text-sm font-semibold tracking-wide text-gray-300">
+                ENGINE COOLING TECHNOLOGY
+              </span>
+            </div>
+
+            <h1 class="display-font text-5xl sm:text-6xl lg:text-8xl font-bold leading-[0.9] tracking-tight">
+              KEEP YOUR
+              <span class="block text-white">ENGINE</span>
+              <span class="block neon-text">COOL.</span>
+            </h1>
+
+            <p class="mt-7 max-w-xl text-gray-400 text-base sm:text-lg leading-8">
+              Meet <strong class="text-white">Vajra Cool</strong> — Green Car Coolant
+              engineered for reliable engine temperature management and dependable
+              cooling-system protection.
+            </p>
+
+            <div class="mt-9 flex flex-col sm:flex-row gap-4">
+              <a
+                href="#contact"
+                class="inline-flex justify-center items-center gap-3 rounded-xl bg-coolant px-7 py-4 font-bold text-black hover:bg-lime-300 transition shadow-neon"
+              >
+                <i class="fa-solid fa-paper-plane"></i>
+                Request Bulk Quote
+              </a>
+
+              <a
+                href="#features"
+                class="inline-flex justify-center items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-7 py-4 font-semibold text-white hover:border-coolant/40 hover:text-coolant transition"
+              >
+                Explore Benefits
+                <i class="fa-solid fa-arrow-down text-xs"></i>
+              </a>
+            </div>
+
+            <div class="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-xs text-gray-500">
+              <div class="flex items-center gap-2">
+                <i class="fa-solid fa-shield-halved text-coolant"></i>
+                Cooling System Protection
+              </div>
+
+              <div class="flex items-center gap-2">
+                <i class="fa-solid fa-temperature-arrow-down text-coolant"></i>
+                Temperature Control
+              </div>
+
+              <div class="flex items-center gap-2">
+                <i class="fa-solid fa-industry text-coolant"></i>
+                Made for Automotive Use
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Visual -->
+          <div class="relative flex justify-center lg:justify-end">
+            <div class="absolute w-80 h-80 rounded-full border border-coolant/10"></div>
+            <div class="absolute w-[420px] h-[420px] rounded-full border border-coolant/5"></div>
+
+            <div class="relative z-10 floating">
+
+              <div class="absolute -left-24 top-24 hidden sm:flex items-center gap-3 glass rounded-xl px-4 py-3">
+                <div class="w-9 h-9 rounded-lg bg-coolant/10 flex items-center justify-center">
+                  <i class="fa-solid fa-temperature-low text-coolant"></i>
+                </div>
+                <div>
+                  <div class="text-[10px] text-gray-500 uppercase tracking-wider">
+                    Cooling
+                  </div>
+                  <div class="text-sm font-bold text-white">
+                    Engine Ready
+                  </div>
+                </div>
+              </div>
+
+              <div class="absolute -right-24 bottom-20 hidden sm:flex items-center gap-3 glass rounded-xl px-4 py-3">
+                <div class="w-9 h-9 rounded-lg bg-coolant/10 flex items-center justify-center">
+                  <i class="fa-solid fa-shield text-coolant"></i>
+                </div>
+                <div>
+                  <div class="text-[10px] text-gray-500 uppercase tracking-wider">
+                    Protection
+                  </div>
+                  <div class="text-sm font-bold text-white">
+                    Anti-Rust
+                  </div>
+                </div>
+              </div>
+
+              <!-- CSS Product Bottle -->
+              <div class="product-bottle">
+                <div class="absolute top-6 left-7 text-[8px] uppercase tracking-[0.35em] text-gray-500">
+                  Automotive Fluid
+                </div>
+
+                <div class="product-label">
+                  <div class="relative z-10 p-5 h-full flex flex-col justify-between">
+
+                    <div>
+                      <div class="text-[10px] tracking-[0.3em] text-gray-500">
+                        UDAY ENTERPRISES
+                      </div>
+
+                      <div class="display-font text-4xl font-bold mt-1">
+                        VAJRA
+                        <span class="text-coolant">COOL</span>
+                      </div>
+                    </div>
+
+                    <div>
+                      <div class="text-coolant font-bold text-xl display-font tracking-wide">
+                        GREEN COOLANT
+                      </div>
+
+                      <div class="text-[9px] text-gray-400 mt-1 uppercase tracking-[0.18em]">
+                        Engine Cooling Protection
+                      </div>
+                    </div>
+
+                    <div class="flex items-center justify-between">
+                      <span class="text-[8px] text-gray-500 uppercase">
+                        Automotive
+                      </span>
+
+                      <i class="fa-solid fa-temperature-arrow-down text-coolant"></i>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="liquid-line"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Scroll -->
+        <div class="absolute bottom-7 left-1/2 -translate-x-1/2 hidden sm:flex flex-col items-center gap-2 text-gray-600">
+          <span class="text-[9px] uppercase tracking-[0.3em]">Scroll</span>
+          <i class="fa-solid fa-chevron-down text-xs scroll-indicator"></i>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         TRUST STRIP
+    ========================== -->
+    <section class="border-y border-white/5 bg-[#080b09]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="grid grid-cols-2 md:grid-cols-4">
+
+          <div class="py-7 px-4 md:px-8 border-r border-white/5 flex items-center gap-4">
+            <i class="fa-solid fa-temperature-half text-coolant text-xl"></i>
+            <div>
+              <div class="text-sm font-bold text-white">Temperature</div>
+              <div class="text-xs text-gray-500">Management</div>
+            </div>
+          </div>
+
+          <div class="py-7 px-4 md:px-8 md:border-r border-white/5 flex items-center gap-4">
+            <i class="fa-solid fa-shield-halved text-coolant text-xl"></i>
+            <div>
+              <div class="text-sm font-bold text-white">Anti-Rust</div>
+              <div class="text-xs text-gray-500">Protection</div>
+            </div>
+          </div>
+
+          <div class="py-7 px-4 md:px-8 border-r border-white/5 flex items-center gap-4">
+            <i class="fa-solid fa-car text-coolant text-xl"></i>
+            <div>
+              <div class="text-sm font-bold text-white">Automotive</div>
+              <div class="text-xs text-gray-500">Application</div>
+            </div>
+          </div>
+
+          <div class="py-7 px-4 md:px-8 flex items-center gap-4">
+            <i class="fa-solid fa-industry text-coolant text-xl"></i>
+            <div>
+              <div class="text-sm font-bold text-white">Manufactured</div>
+              <div class="text-xs text-gray-500">By Uday Enterprises</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         FEATURES
+    ========================== -->
+    <section id="features" class="py-24 sm:py-28 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+
+        <div class="max-w-3xl mb-14">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-8 h-px bg-coolant"></span>
+            <span class="text-coolant text-xs font-bold tracking-[0.25em] uppercase">
+              Why Vajra Cool
+            </span>
+          </div>
+
+          <h2 class="display-font text-4xl sm:text-5xl lg:text-6xl font-bold">
+            BUILT FOR THE
+            <span class="text-coolant">HEAT.</span>
+          </h2>
+
+          <p class="mt-5 text-gray-400 leading-7">
+            A dependable coolant plays an important role in keeping a vehicle's
+            cooling system operating effectively. Vajra Cool is designed with
+            automotive cooling needs in mind.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+          <!-- Feature 1 -->
+          <div class="card-hover rounded-2xl border border-white/5 bg-[#0c100e] p-7">
+            <div class="w-14 h-14 rounded-xl bg-coolant/10 border border-coolant/15 flex items-center justify-center">
+              <i class="fa-solid fa-temperature-arrow-down text-2xl text-coolant"></i>
+            </div>
+
+            <div class="mt-7 text-xs tracking-[0.2em] text-gray-600 font-bold">
+              01
+            </div>
+
+            <h3 class="display-font text-2xl font-bold mt-2">
+              Optimal Temperature
+            </h3>
+
+            <p class="text-sm text-gray-500 leading-6 mt-3">
+              Helps manage engine operating temperature and supports efficient
+              heat transfer through the vehicle cooling system.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="card-hover rounded-2xl border border-white/5 bg-[#0c100e] p-7">
+            <div class="w-14 h-14 rounded-xl bg-coolant/10 border border-coolant/15 flex items-center justify-center">
+              <i class="fa-solid fa-shield-halved text-2xl text-coolant"></i>
+            </div>
+
+            <div class="mt-7 text-xs tracking-[0.2em] text-gray-600 font-bold">
+              02
+            </div>
+
+            <h3 class="display-font text-2xl font-bold mt-2">
+              Anti-Rust Support
+            </h3>
+
+            <p class="text-sm text-gray-500 leading-6 mt-3">
+              Formulated for cooling-system protection and to help reduce the
+              risk of corrosion-related issues.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="card-hover rounded-2xl border border-white/5 bg-[#0c100e] p-7">
+            <div class="w-14 h-14 rounded-xl bg-coolant/10 border border-coolant/15 flex items-center justify-center">
+              <i class="fa-solid fa-gauge-high text-2xl text-coolant"></i>
+            </div>
+
+            <div class="mt-7 text-xs tracking-[0.2em] text-gray-600 font-bold">
+              03
+            </div>
+
+            <h3 class="display-font text-2xl font-bold mt-2">
+              Reliable Performance
+            </h3>
+
+            <p class="text-sm text-gray-500 leading-6 mt-3">
+              Designed as a practical automotive coolant solution for everyday
+              vehicle cooling-system requirements.
+            </p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="card-hover rounded-2xl border border-white/5 bg-[#0c100e] p-7">
+            <div class="w-14 h-14 rounded-xl bg-coolant/10 border border-coolant/15 flex items-center justify-center">
+              <i class="fa-solid fa-wind text-2xl text-coolant"></i>
+            </div>
+
+            <div class="mt-7 text-xs tracking-[0.2em] text-gray-600 font-bold">
+              04
+            </div>
+
+            <h3 class="display-font text-2xl font-bold mt-2">
+              Cooling Protection
+            </h3>
+
+            <p class="text-sm text-gray-500 leading-6 mt-3">
+              Supports the cooling system against demanding operating
+              conditions and helps maintain dependable coolant circulation.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         PRODUCT / CTA
+    ========================== -->
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+        <div class="relative overflow-hidden rounded-3xl border border-coolant/15 bg-gradient-to-br from-[#101710] to-[#080b09] p-8 sm:p-12 lg:p-16">
+
+          <div class="absolute -right-20 -top-20 w-80 h-80 bg-coolant/10 rounded-full blur-3xl"></div>
+
+          <div class="relative z-10 grid lg:grid-cols-[1fr_auto] gap-10 items-center">
+            <div>
+              <div class="text-coolant text-xs font-bold tracking-[0.25em] uppercase mb-4">
+                VAJRA COOL
+              </div>
+
+              <h2 class="display-font text-4xl sm:text-5xl font-bold">
+                COOLING YOU CAN
+                <span class="text-coolant">COUNT ON.</span>
+              </h2>
+
+              <p class="text-gray-400 mt-4 max-w-2xl leading-7">
+                Looking for coolant supply for your workshop, dealership,
+                distributor network or automotive business? Connect with
+                Uday Enterprises for bulk order enquiries.
+              </p>
+            </div>
+
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center gap-3 rounded-xl bg-coolant px-7 py-4 font-bold text-black hover:bg-lime-300 transition shadow-neon whitespace-nowrap"
+            >
+              Talk to Us
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         ABOUT US
+    ========================== -->
+    <section id="about" class="py-24 sm:py-28 bg-[#080b09] border-y border-white/5">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+
+        <div class="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+
+          <div>
+            <div class="flex items-center gap-3 mb-5">
+              <span class="w-8 h-px bg-coolant"></span>
+              <span class="text-coolant text-xs font-bold tracking-[0.25em] uppercase">
+                About The Company
+              </span>
+            </div>
+
+            <h2 class="display-font text-4xl sm:text-5xl lg:text-6xl font-bold">
+              FROM
+              <span class="text-coolant">UDAY ENTERPRISES</span>
+              TO YOUR ENGINE.
+            </h2>
+
+            <p class="mt-6 text-gray-400 leading-8">
+              <strong class="text-white">Uday Enterprises</strong> is the company
+              behind <strong class="text-coolant">Vajra Cool</strong> Green Car
+              Coolant, focused on providing practical automotive cooling
+              solutions.
+            </p>
+
+            <p class="mt-4 text-gray-500 leading-7">
+              With a focus on automotive coolant applications, Vajra Cool is
+              positioned as a dependable choice for vehicle owners, workshops,
+              distributors and businesses looking for coolant supply.
+            </p>
+
+            <div class="mt-9 grid sm:grid-cols-2 gap-4">
+
+              <div class="rounded-xl border border-white/5 bg-[#0d110f] p-5">
+                <div class="text-xs text-gray-600 uppercase tracking-widest">
+                  Company
+                </div>
+                <div class="mt-2 font-bold text-white">
+                  Uday Enterprises
+                </div>
+              </div>
+
+              <div class="rounded-xl border border-white/5 bg-[#0d110f] p-5">
+                <div class="text-xs text-gray-600 uppercase tracking-widest">
+                  Owner
+                </div>
+                <div class="mt-2 font-bold text-white">
+                  Shailendra Kumar
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- Address Card -->
+          <div class="relative">
+
+            <div class="absolute -inset-5 rounded-3xl bg-coolant/5 blur-2xl"></div>
+
+            <div class="relative rounded-3xl border border-white/5 bg-[#0d110f] overflow-hidden">
+
+              <div class="h-2 bg-gradient-to-r from-coolantDark via-coolant to-coolantDark"></div>
+
+              <div class="p-7 sm:p-9">
+
+                <div class="flex items-center gap-4">
+                  <div class="w-14 h-14 rounded-xl bg-coolant/10 flex items-center justify-center">
+                    <i class="fa-solid fa-location-dot text-coolant text-xl"></i>
+                  </div>
+
+                  <div>
+                    <div class="text-xs text-gray-600 uppercase tracking-[0.2em]">
+                      Factory Location
+                    </div>
+
+                    <div class="display-font text-2xl font-bold mt-1">
+                      UDAY ENTERPRISES
+                    </div>
+                  </div>
+                </div>
+
+                <div class="section-line my-8"></div>
+
+                <div class="flex gap-4">
+                  <i class="fa-solid fa-map-pin text-coolant mt-1"></i>
+
+                  <p class="text-gray-400 leading-7">
+                    Village Bohadpura,<br />
+                    Infront Of pani ki tanki,<br />
+                    Post- Kukargaon,<br />
+                    Orai, Jalaun,<br />
+                    Uttar Pradesh - 285001
+                  </p>
+                </div>
+
+                <div class="mt-8 rounded-xl border border-coolant/10 bg-coolant/5 p-5">
+                  <div class="flex gap-3">
+                    <i class="fa-solid fa-circle-info text-coolant mt-1"></i>
+                    <p class="text-sm text-gray-400 leading-6">
+                      For product availability, distribution and bulk-order
+                      requirements, please use the enquiry form below.
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         CONTACT / ENQUIRY
+    ========================== -->
+    <section id="contact" class="py-24 sm:py-28 relative overflow-hidden">
+      <div class="hero-glow -right-72 top-20"></div>
+
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
+
+        <div class="grid lg:grid-cols-[0.85fr_1.15fr] gap-12 lg:gap-20">
+
+          <!-- Contact Info -->
+          <div>
+            <div class="flex items-center gap-3 mb-5">
+              <span class="w-8 h-px bg-coolant"></span>
+              <span class="text-coolant text-xs font-bold tracking-[0.25em] uppercase">
+                Get In Touch
+              </span>
+            </div>
+
+            <h2 class="display-font text-4xl sm:text-5xl lg:text-6xl font-bold">
+              LET'S TALK
+              <span class="text-coolant">BUSINESS.</span>
+            </h2>
+
+            <p class="mt-6 text-gray-400 leading-7 max-w-lg">
+              Need Green Car Coolant for your business? Send us your requirement
+              and our team can connect with you regarding your enquiry.
+            </p>
+
+            <div class="mt-10 space-y-4">
+
+              <div class="flex gap-4 rounded-2xl border border-white/5 bg-[#0c100e] p-5">
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-coolant/10 flex items-center justify-center">
+                  <i class="fa-solid fa-building text-coolant"></i>
+                </div>
+
+                <div>
+                  <div class="text-xs text-gray-600 uppercase tracking-widest">
+                    Company
+                  </div>
+                  <div class="mt-1 font-semibold">
+                    Uday Enterprises
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex gap-4 rounded-2xl border border-white/5 bg-[#0c100e] p-5">
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-coolant/10 flex items-center justify-center">
+                  <i class="fa-solid fa-user text-coolant"></i>
+                </div>
+
+                <div>
+                  <div class="text-xs text-gray-600 uppercase tracking-widest">
+                    Owner
+                  </div>
+                  <div class="mt-1 font-semibold">
+                    Shailendra Kumar
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex gap-4 rounded-2xl border border-white/5 bg-[#0c100e] p-5">
+                <div class="w-11 h-11 shrink-0 rounded-xl bg-coolant/10 flex items-center justify-center">
+                  <i class="fa-solid fa-location-dot text-coolant"></i>
+                </div>
+
+                <div>
+                  <div class="text-xs text-gray-600 uppercase tracking-widest">
+                    Factory
+                  </div>
+                  <div class="mt-1 text-sm text-gray-400 leading-6">
+                    Village Bohadpura, Infront Of pani ki tanki,
+                    Post- Kukargaon, Orai, Jalaun, Uttar Pradesh - 285001
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- Form -->
+          <div class="relative z-10">
+            <div class="rounded-3xl border border-white/5 bg-[#0c100e] p-6 sm:p-8 lg:p-10 shadow-2xl">
+
+              <div class="mb-8">
+                <h3 class="display-font text-3xl font-bold">
+                  BULK ORDER ENQUIRY
+                </h3>
+
+                <p class="text-sm text-gray-500 mt-2">
+                  Tell us what you need. This form is currently for enquiry UI.
+                </p>
+              </div>
+
+              <form id="enquiryForm" class="space-y-5">
+
+                <div class="grid sm:grid-cols-2 gap-5">
+
+                  <div>
+                    <label for="name" class="block text-xs font-semibold text-gray-400 mb-2">
+                      Your Name
+                    </label>
+
+                    <input
+                      id="name"
+                      name="name"
+                      type="text"
+                      required
+                      placeholder="Enter your name"
+                      class="input-field w-full rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-700"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="company" class="block text-xs font-semibold text-gray-400 mb-2">
+                      Company / Business
+                    </label>
+
+                    <input
+                      id="company"
+                      name="company"
+                      type="text"
+                      placeholder="Business name"
+                      class="input-field w-full rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-700"
+                    />
+                  </div>
+
+                </div>
+
+
+                <div class="grid sm:grid-cols-2 gap-5">
+
+                  <div>
+                    <label for="phone" class="block text-xs font-semibold text-gray-400 mb-2">
+                      Phone Number
+                    </label>
+
+                    <input
+                      id="phone"
+                      name="phone"
+                      type="tel"
+                      required
+                      placeholder="+91 XXXXX XXXXX"
+                      class="input-field w-full rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-700"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="email" class="block text-xs font-semibold text-gray-400 mb-2">
+                      Email
+                    </label>
+
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      placeholder="you@example.com"
+                      class="input-field w-full rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-700"
+                    />
+                  </div>
+
+                </div>
+
+
+                <div>
+                  <label for="quantity" class="block text-xs font-semibold text-gray-400 mb-2">
+                    Approximate Requirement
+                  </label>
+
+                  <select
+                    id="quantity"
+                    name="quantity"
+                    class="input-field w-full rounded-xl px-4 py-3.5 text-sm text-gray-300"
+                  >
+                    <option value="">Select requirement</option>
+                    <option>Small Quantity</option>
+                    <option>100 - 500 Litres</option>
+                    <option>500 - 1,000 Litres</option>
+                    <option>1,000+ Litres</option>
+                    <option>Distributor / Dealer Enquiry</option>
+                  </select>
+                </div>
+
+
+                <div>
+                  <label for="message" class="block text-xs font-semibold text-gray-400 mb-2">
+                    Your Requirement
+                  </label>
+
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Tell us about your requirement..."
+                    class="input-field w-full rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-700 resize-none"
+                  ></textarea>
+                </div>
+
+
+                <button
+                  type="submit"
+                  class="w-full rounded-xl bg-coolant px-6 py-4 font-bold text-black hover:bg-lime-300 transition shadow-neon flex items-center justify-center gap-3"
+                >
+                  <i class="fa-solid fa-paper-plane"></i>
+                  Submit Enquiry
+                </button>
+
+                <p id="formMessage" class="hidden text-center text-sm text-coolant pt-2">
+                  Thank you! Your enquiry has been recorded in this demo interface.
+                </p>
+
+              </form>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="border-t border-white/5 bg-[#030504]">
+
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-14">
+
+      <div class="grid md:grid-cols-[1.4fr_0.8fr_1fr] gap-10">
+
+        <!-- Brand -->
+        <div>
+          <a href="#home" class="inline-flex items-center gap-3">
+            <div class="w-11 h-11 rounded-xl bg-coolant/10 border border-coolant/20 flex items-center justify-center">
+              <i class="fa-solid fa-droplet text-coolant"></i>
+            </div>
+
+            <div>
+              <div class="display-font text-2xl font-bold">
+                VAJRA <span class="text-coolant">COOL</span>
+              </div>
+              <div class="text-[9px] tracking-[0.3em] text-gray-600 uppercase">
+                Green Car Coolant
+              </div>
+            </div>
+          </a>
+
+          <p class="mt-5 text-sm text-gray-600 leading-6 max-w-sm">
+            Automotive coolant solutions from Uday Enterprises,
+            Orai, Jalaun, Uttar Pradesh.
+          </p>
+        </div>
+
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-gray-500 font-bold">
+            Quick Links
+          </h4>
+
+          <div class="mt-5 flex flex-col gap-3">
+            <a href="#home" class="text-sm text-gray-500 hover:text-coolant transition">
+              Home
+            </a>
+
+            <a href="#features" class="text-sm text-gray-500 hover:text-coolant transition">
+              Benefits
+            </a>
+
+            <a href="#about" class="text-sm text-gray-500 hover:text-coolant transition">
+              About Us
+            </a>
+
+            <a href="#contact" class="text-sm text-gray-500 hover:text-coolant transition">
+              Bulk Enquiry
+            </a>
+          </div>
+        </div>
+
+
+        <!-- Factory -->
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] text-gray-500 font-bold">
+            Factory
+          </h4>
+
+          <div class="mt-5 flex gap-3">
+            <i class="fa-solid fa-location-dot text-coolant mt-1"></i>
+
+            <p class="text-sm text-gray-600 leading-6">
+              Village Bohadpura,<br />
+              Infront Of pani ki tanki,<br />
+              Post- Kukargaon,<br />
+              Orai, Jalaun,<br />
+              Uttar Pradesh - 285001
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="section-line mt-12"></div>
+
+
+      <div class="pt-7 flex flex-col sm:flex-row justify-between items-center gap-4">
+
+        <p class="text-xs text-gray-700 text-center sm:text-left">
+          © <span id="currentYear"></span> Uday Enterprises. All rights reserved.
+        </p>
+
+        <div class="flex items-center gap-2 text-xs text-gray-700">
+          <span>Powered by</span>
+          <span class="text-gray-500 font-semibold">Vajra Cool</span>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- =========================
+       JAVASCRIPT
+  ========================== -->
+  <script>
+    // Current year
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+
+    // Mobile navigation
+    const menuButton = document.getElementById("menuButton");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const mobileLinks = document.querySelectorAll(".mobile-link");
+
+    menuButton.addEventListener("click", () => {
+      mobileMenu.classList.toggle("open");
+
+      const icon = menuButton.querySelector("i");
+
+      if (mobileMenu.classList.contains("open")) {
+        icon.classList.remove("fa-bars");
+        icon.classList.add("fa-xmark");
+      } else {
+        icon.classList.remove("fa-xmark");
+        icon.classList.add("fa-bars");
+      }
+    });
+
+
+    // Close mobile menu after clicking a link
+    mobileLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.remove("open");
+
+        const icon = menuButton.querySelector("i");
+        icon.classList.remove("fa-xmark");
+        icon.classList.add("fa-bars");
+      });
+    });
+
+
+    // Demo enquiry form
+    const enquiryForm = document.getElementById("enquiryForm");
+    const formMessage = document.getElementById("formMessage");
+
+    enquiryForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      formMessage.classList.remove("hidden");
+
+      enquiryForm.reset();
+
+      setTimeout(() => {
+        formMessage.classList.add("hidden");
+      }, 5000);
+    });
+
+
+    // Simple reveal animation using IntersectionObserver
+    const revealElements = document.querySelectorAll(
+      "section > div, .card-hover"
+    );
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.08
+      }
+    );
+
+    revealElements.forEach((element) => {
+      element.style.opacity = "0";
+      element.style.transform = "translateY(18px)";
+      element.style.transition =
+        "opacity 0.7s ease, transform 0.7s ease";
+
+      observer.observe(element);
+    });
+  </script>
+
+</body>
+</html>
